@@ -1,0 +1,358 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+// ENUMS
+
+enum UserRole {
+  recruiter
+  admin
+}
+
+enum CampaignStatus {
+  initialized
+  draft
+  prepared
+  active
+  paused
+  closed
+}
+
+enum ExperienceLevel {
+  intern
+  junior
+  mid
+  senior
+}
+
+enum CandidateSource {
+  linkedin
+  referral
+  career_page
+  manual
+}
+
+enum CandidateStatus {
+  applied
+  screening
+  interviewing
+  rejected
+  selected
+}
+
+enum InterviewType {
+  ai
+  human
+  coding
+  system_design
+}
+
+enum InterviewMode {
+  voice
+  video
+  text
+}
+
+enum InterviewStatus {
+  scheduled
+  in_progress
+  completed
+  cancelled
+}
+
+enum Recommendation {
+  hire
+  no_hire
+  hold
+}
+
+enum JobType {
+  fulltime
+  contract
+}
+
+enum LocationType {
+  onsite
+  remote
+  hybrid
+}
+
+enum CommunicationDirection {
+  INBOUND
+  OUTBOUND
+}
+
+enum EmailStatus {
+  SENT
+  DELIVERED
+  BOUNCED
+  FAILED
+}
+
+// USERS (Recruiters)
+
+
+model User {
+  id            String      @id @default(uuid())
+  email         String      @unique
+  passwordHash  String
+  name          String?
+  role          UserRole    @default(recruiter)
+  companyName   String?
+  isActive      Boolean     @default(true)
+
+  campaigns     Campaign[]
+
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+}
+
+// CAMPAIGNS
+
+
+model Campaign {
+  id               String          @id @default(uuid())
+  recruiterId      String
+  recruiter        User            @relation(fields: [recruiterId], references: [id])
+
+  campaignName     String
+  jobTitle         String
+  jobDescription   String?        @db.Text
+  jobType          JobType
+  location         LocationType
+  country          String?
+  city             String?
+  state            String?
+  experienceLevel  ExperienceLevel
+  status           CampaignStatus  @default(initialized)
+
+  salary           String?
+  discloseCompensation Boolean     @default(false)  
+
+  clientName       String?         
+  discloseClient   Boolean         @default(false)  
+  clientDescription String?        @db.Text  
+
+  requiredSkills   Json?          
+  desiredSkills    Json?
+
+  interviewQuestions Json?
+
+  startDate        DateTime?
+  endDate          DateTime?
+
+  candidates       Candidate[]
+  interviews       Interview[]
+  emails           Email[]
+
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+
+  @@index([recruiterId])
+}
+
+// CANDIDATES
+
+model Candidate {
+  id            String          @id @default(uuid())
+  campaignId    String
+  campaign      Campaign        @relation(fields: [campaignId], references: [id])
+
+  name          String?
+  email         String?
+  phone         String?
+  resumeUrl     String?
+  resumeUploaded Boolean        @default(false)
+  status        CandidateStatus  @default(applied)
+
+  interviews    Interview[]
+  emails        Email[]
+  resume        Resume?
+
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+
+  @@index([campaignId])
+}
+
+// RESUME DATA
+
+model Resume {
+  id            String       @id @default(uuid())
+  candidateId   String       @unique
+  candidate     Candidate    @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+
+  name          String?
+  email         String?
+  phone         String?
+  skills        Json?        // Array of strings
+
+  experience    Experience[]
+  education     Education[]
+  projects      Project[]
+
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+
+  @@index([candidateId])
+}
+
+model Experience {
+  id            String    @id @default(uuid())
+  resumeId      String
+  resume        Resume    @relation(fields: [resumeId], references: [id], onDelete: Cascade)
+
+  company       String
+  role          String
+  description   String?   @db.Text
+  startDate     String?   // Storing as string to match the format from parser
+  endDate       String?   // null means current position
+
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  @@index([resumeId])
+}
+
+model Education {
+  id              String    @id @default(uuid())
+  resumeId        String
+  resume          Resume    @relation(fields: [resumeId], references: [id], onDelete: Cascade)
+
+  institution     String
+  degree          String
+  fieldOfStudy    String?
+  startDate       String?   // Storing as string to match the format from parser
+  endDate         String?
+
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@index([resumeId])
+}
+
+model Project {
+  id            String    @id @default(uuid())
+  resumeId      String
+  resume        Resume    @relation(fields: [resumeId], references: [id], onDelete: Cascade)
+
+  name          String
+  description   String?   @db.Text
+  technologies  Json?     // Array of strings
+  startDate     String?   // Storing as string to match the format from parser
+  endDate       String?
+
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  @@index([resumeId])
+}
+
+// INTERVIEWS
+
+model Interview {
+  id             String           @id @default(uuid())
+  candidateId    String
+  campaignId     String
+
+  candidate      Candidate        @relation(fields: [candidateId], references: [id])
+  campaign       Campaign         @relation(fields: [campaignId], references: [id])
+
+  interviewToken String?          @unique
+  tokenExpiresAt DateTime?
+
+  scheduledAt    DateTime?
+  startedAt      DateTime?
+  endedAt        DateTime?
+  status         InterviewStatus  @default(scheduled)
+
+  overallScore   Int?
+  agentVersion   String?
+
+  responses      InterviewResponse[]
+  summary        InterviewSummary?
+
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+
+  @@index([candidateId])
+  @@index([campaignId])
+}
+
+// INTERVIEW RESPONSES
+
+model InterviewResponse {
+  id              String     @id @default(uuid())
+  interviewId     String
+  interview       Interview  @relation(fields: [interviewId], references: [id])
+
+  question        String
+  answer          String
+  score           Int?
+  notes           String?
+
+  confidenceScore     Int?
+  communicationScore Int?
+
+  createdAt      DateTime   @default(now())
+
+  @@index([interviewId])
+}
+
+// INTERVIEW SUMMARY
+
+model InterviewSummary {
+  id                  String          @id @default(uuid())
+  interviewId         String          @unique
+  interview           Interview       @relation(fields: [interviewId], references: [id])
+
+  strengths           String?
+  weaknesses          String?
+  finalRecommendation Recommendation
+  generatedBy         String          // 'ai' | 'human'
+
+  createdAt           DateTime        @default(now())
+}
+
+model Email {
+  id            String                  @id @default(uuid())
+  candidateId   String
+  candidate     Candidate               @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+  
+  campaignId    String?
+  campaign      Campaign?               @relation(fields: [campaignId], references: [id])
+
+  from          String
+  to            String
+  cc            String?
+  subject       String
+  content       String                  @db.Text
+  
+  direction     CommunicationDirection
+  status        EmailStatus             @default(SENT)
+  
+  messageId     String?
+  uniqueId      String?                 @unique
+  errorReason   String?
+
+  sentAt        DateTime?
+
+  createdAt     DateTime                @default(now())
+  updatedAt     DateTime                @updatedAt
+
+  @@index([candidateId])
+  @@index([campaignId])
+  @@index([uniqueId])
+  @@index([status])
+}

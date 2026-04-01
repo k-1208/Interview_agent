@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "id": 1,
+    "name": "Kunal Gupta",
+    "email": "kunalgupta120@gmail.com",
+    "phone": "+91 62399 37184",
+    "location": "Adams County, Washington",
+    "jobTitle": "Software Developer",
+    "experience": "5 years",
+    "currentCompany": "Kunal Enterprises",
+    "education": "Bachelor's in Computer Science",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "TypeScript",
+      "Python",
+      "AWS",
+      "Docker"
+    ]
+  },
+  "campaignInfo": {
+    "campaignId": 1,
+    "campaignName": "Software Engineer Campaign",
+    "jobTitle": "Senior Software Engineer",
+    "client": "Tech Corp",
+    "location": "San Francisco, CA"
+  },
+  "callHistory": [
+    {
+      "id": 1,
+      "calledAt": "Nov 12, 2025, 07:46 PM",
+      "callStatus": "Connected",
+      "callOutcome": "Unidentified",
+      "duration": "0:29",
+      "caller": "+1 732 466 1405",
+      "cost": "00.13",
+      "transcript": "Hello, this is calling regarding the Senior Software Engineer position at Tech Corp. Am I speaking with the right person?",
+      "recording": "https://example.com/recording1.mp3"
+    },
+    {
+      "id": 2,
+      "calledAt": "Nov 10, 2025, 03:25 PM",
+      "callStatus": "Voicemail",
+      "callOutcome": "Voicemail",
+      "duration": "0:12",
+      "caller": "+1 732 466 1405",
+      "cost": "00.05",
+      "transcript": "Left voicemail message",
+      "recording": null
+    }
+  ],
+  "interviewSchedule": null,
+  "notes": [
+    {
+      "id": 1,
+      "createdAt": "Nov 12, 2025, 08:00 PM",
+      "createdBy": "System",
+      "note": "Initial contact made. Candidate seemed interested but unable to identify properly."
+    }
+  ],
+  "resumeUrl": "/resumes/kunal-gupta.pdf",
+  "status": "Contacted",
+  "tags": ["Full Stack", "Remote Ready", "Quick Responder"],
+  "rating": 4,
+  "nextAction": "Follow-up call required",
+  "nextActionDate": "Nov 15, 2025"
+}

@@ -1,0 +1,90 @@
+{
+  "stats": [
+    {
+      "label": "Completed",
+      "value": 0,
+      "color": "green",
+      "icon": "checkCircle"
+    },
+    {
+      "label": "Running",
+      "value": 0,
+      "color": "orange",
+      "icon": "playCircle"
+    },
+    {
+      "label": "Paused",
+      "value": 0,
+      "color": "yellow",
+      "icon": "pauseCircle"
+    },
+    {
+      "label": "Paused (No Credit)",
+      "value": 0,
+      "color": "red",
+      "icon": "creditCard"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": 1,
+      "name": "Software Engineer Campaign",
+      "userName": "John Doe",
+      "jobTitle": "Senior Software Engineer",
+      "client": "Tech Corp",
+      "location": "San Francisco, CA",
+      "candidateCount": 45,
+      "cost": 1250.5,
+      "status": "running",
+      "interactions": 128
+    },
+    {
+      "id": 2,
+      "name": "Product Manager Hiring",
+      "userName": "Jane Smith",
+      "jobTitle": "Product Manager",
+      "client": "Startup Inc",
+      "location": "Remote",
+      "candidateCount": 32,
+      "cost": 980.0,
+      "status": "paused",
+      "interactions": 95
+    },
+    {
+      "id": 3,
+      "name": "Data Scientist Role",
+      "userName": "Mike Johnson",
+      "jobTitle": "Data Scientist",
+      "client": "AI Solutions",
+      "location": "New York, NY",
+      "candidateCount": 28,
+      "cost": 1100.75,
+      "status": "completed",
+      "interactions": 156
+    },
+    {
+      "id": 4,
+      "name": "Frontend Developer",
+      "userName": "Sarah Wilson",
+      "jobTitle": "React Developer",
+      "client": "Web Agency",
+      "location": "Austin, TX",
+      "candidateCount": 38,
+      "cost": 890.25,
+      "status": "running",
+      "interactions": 112
+    },
+    {
+      "id": 5,
+      "name": "DevOps Engineer",
+      "userName": "Tom Brown",
+      "jobTitle": "DevOps Engineer",
+      "client": "Cloud Services",
+      "location": "Seattle, WA",
+      "candidateCount": 22,
+      "cost": 1350.0,
+      "status": "paused_no_credit",
+      "interactions": 67
+    }
+  ]
+}

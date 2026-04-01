@@ -1,0 +1,211 @@
+{
+  "campaign": {
+    "id": 1,
+    "name": "Software Engineer Campaign",
+    "status": "running",
+    "createdDate": "2026-01-15",
+    "userName": "John Doe",
+    "jobTitle": "Senior Software Engineer",
+    "client": "Tech Corp",
+    "location": "San Francisco, CA",
+    "jobType": "Full Time",
+    "locationType": "Hybrid",
+    "seniorityLevel": "Senior Level",
+    "salary": "$120,000 - $160,000",
+    "candidateCount": 45,
+    "totalCost": 1250.5,
+    "interactions": 128
+  },
+  "jobDescription": "We are seeking a Senior Software Engineer to join our dynamic team. The ideal candidate will have 5+ years of experience in full-stack development, strong problem-solving skills, and a passion for building scalable applications. You'll work on cutting-edge technologies and collaborate with cross-functional teams to deliver high-quality software solutions.",
+  "requiredSkills": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "TypeScript",
+    "AWS",
+    "Docker",
+    "MongoDB",
+    "Git"
+  ],
+  "desiredSkills": ["GraphQL", "Kubernetes", "CI/CD", "Microservices"],
+  "industries": ["Technology", "SaaS", "E-commerce"],
+  "contractTypes": ["W2", "Independent Contractor"],
+  "clientDescription": "Tech Corp is a leading technology company specializing in cloud-based solutions for enterprise clients. With over 500 employees across 10 countries, we're committed to innovation and delivering exceptional value to our customers.",
+  "campaignSettings": {
+    "preScreening": true,
+    "interview": true,
+    "contactMethods": ["Call", "Email", "SMS"],
+    "customQuestions": [
+      "What interests you most about this role?",
+      "Describe your experience with microservices architecture."
+    ],
+    "greeting": "Hi! Thank you for your interest in the Senior Software Engineer position at Tech Corp."
+  },
+  "stats": {
+    "totalCalls": 128,
+    "connectedCalls": 85,
+    "voicemails": 23,
+    "noAnswer": 15,
+    "callFailures": 5,
+    "avgCallDuration": "4:35",
+    "interested": 42,
+    "notInterested": 28,
+    "callback": 15
+  },
+  "candidates": [
+    {
+      "id": 1,
+      "name": "Kunal Gupta",
+      "contactDetails": {
+        "phone": "+91 62399 37184",
+        "email": "kunalgupta120@gmail.com"
+      },
+      "callOutcome": "Unidentified",
+      "calledAt": "Nov 12, 2025, 07:46 PM",
+      "callStatus": "Connected",
+      "caller": "+1 732 466 1405",
+      "cost": "00.13",
+      "duration": "0:29",
+      "transcript": true,
+      "interactions": 1
+    },
+    {
+      "id": 2,
+      "name": "Sarah Mitchell",
+      "contactDetails": {
+        "phone": "+1 555 123-4567",
+        "email": "sarah.mitchell@email.com"
+      },
+      "callOutcome": "Interested",
+      "calledAt": "Nov 28, 2025, 03:07 PM",
+      "callStatus": "Connected",
+      "caller": "+1 732 466 1405",
+      "cost": "00.19",
+      "duration": "1:45",
+      "transcript": true,
+      "interactions": 2
+    },
+    {
+      "id": 3,
+      "name": "Michael Chen",
+      "contactDetails": {
+        "phone": "+1 555 234-5678",
+        "email": "michael.chen@email.com"
+      },
+      "callOutcome": "Voicemail",
+      "calledAt": "Feb 28, 2025, 04:38 PM",
+      "callStatus": "Voicemail",
+      "caller": "+1 732 466 1405",
+      "cost": "02.91",
+      "duration": "0:15",
+      "transcript": false,
+      "interactions": 7
+    },
+    {
+      "id": 4,
+      "name": "Emily Rodriguez",
+      "contactDetails": {
+        "phone": "+1 555 345-6789",
+        "email": "emily.rodriguez@email.com"
+      },
+      "callOutcome": "Not Interested",
+      "calledAt": "Feb 23, 2025, 10:46 PM",
+      "callStatus": "Connected",
+      "caller": "+1 732 466 1405",
+      "cost": "02.08",
+      "duration": "2:15",
+      "transcript": true,
+      "interactions": 2
+    },
+    {
+      "id": 5,
+      "name": "James Wilson",
+      "contactDetails": {
+        "phone": "+1 555 456-7890",
+        "email": "james.wilson@email.com"
+      },
+      "callOutcome": "Interested",
+      "calledAt": "Nov 15, 2025, 02:30 PM",
+      "callStatus": "Connected",
+      "caller": "+1 732 466 1405",
+      "cost": "00.22",
+      "duration": "3:20",
+      "transcript": true,
+      "interactions": 1
+    },
+    {
+      "id": 6,
+      "name": "Lisa Anderson",
+      "contactDetails": {
+        "phone": "+1 555 567-8901",
+        "email": "lisa.anderson@email.com"
+      },
+      "callOutcome": "Callback Requested",
+      "calledAt": "Nov 20, 2025, 11:15 AM",
+      "callStatus": "Connected",
+      "caller": "+1 732 466 1405",
+      "cost": "00.18",
+      "duration": "1:32",
+      "transcript": true,
+      "interactions": 3
+    },
+    {
+      "id": 7,
+      "name": "David Park",
+      "contactDetails": {
+        "phone": "+1 555 678-9012",
+        "email": "david.park@email.com"
+      },
+      "callOutcome": "Voicemail",
+      "calledAt": "Nov 18, 2025, 09:22 AM",
+      "callStatus": "Voicemail",
+      "caller": "+1 732 466 1405",
+      "cost": "00.05",
+      "duration": "0:08",
+      "transcript": false,
+      "interactions": 1
+    },
+    {
+      "id": 8,
+      "name": "Maria Garcia",
+      "contactDetails": {
+        "phone": "+1 555 789-0123",
+        "email": "maria.garcia@email.com"
+      },
+      "callOutcome": "Interested",
+      "calledAt": "Nov 25, 2025, 04:45 PM",
+      "callStatus": "Connected",
+      "caller": "+1 732 466 1405",
+      "cost": "00.28",
+      "duration": "4:10",
+      "transcript": true,
+      "interactions": 1
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-02-04",
+      "event": "Campaign Status Update",
+      "description": "5 new candidates responded positively",
+      "type": "success"
+    },
+    {
+      "date": "2026-02-03",
+      "event": "Batch Call Completed",
+      "description": "Completed calls to 25 candidates",
+      "type": "info"
+    },
+    {
+      "date": "2026-02-01",
+      "event": "Campaign Started",
+      "description": "Campaign went live with 45 candidates",
+      "type": "info"
+    },
+    {
+      "date": "2026-01-15",
+      "event": "Campaign Created",
+      "description": "Campaign created by John Doe",
+      "type": "success"
+    }
+  ]
+}

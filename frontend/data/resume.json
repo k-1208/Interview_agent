@@ -1,0 +1,74 @@
+{
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Tech Solutions Inc.",
+      "start_date": "2022-01-15",
+      "end_date": null,
+      "description": "Lead development of scalable web applications using React and Node.js. Mentored junior developers and conducted code reviews. Implemented CI/CD pipelines reducing deployment time by 40%. Collaborated with cross-functional teams to deliver high-quality software solutions."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Digital Innovations Ltd.",
+      "start_date": "2019-06-01",
+      "end_date": "2021-12-31",
+      "description": "Developed and maintained RESTful APIs using Express.js and MongoDB. Built responsive user interfaces with React and TypeScript. Optimized database queries improving performance by 30%. Participated in agile development processes and sprint planning."
+    },
+    {
+      "role": "Junior Developer",
+      "company": "StartUp Ventures",
+      "start_date": "2018-03-01",
+      "end_date": "2019-05-31",
+      "description": "Assisted in building web applications using JavaScript and Python. Wrote unit tests and performed debugging. Contributed to documentation and technical specifications. Learned modern development practices and version control with Git."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "institution": "University of Technology",
+      "end_date": "2018"
+    },
+    {
+      "degree": "Master of Science",
+      "field_of_study": "Software Engineering",
+      "institution": "Tech University",
+      "end_date": "2020"
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Python",
+    "MongoDB",
+    "PostgreSQL",
+    "Express.js",
+    "Next.js",
+    "Git",
+    "Docker",
+    "AWS",
+    "REST APIs",
+    "GraphQL",
+    "CI/CD",
+    "Agile/Scrum"
+  ],
+  "projects": [
+    {
+      "name": "E-Commerce Platform",
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe"],
+      "description": "Built a full-stack e-commerce platform with payment integration, user authentication, and inventory management. Implemented real-time order tracking and admin dashboard."
+    },
+    {
+      "name": "Task Management System",
+      "technologies": ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
+      "description": "Developed a collaborative task management application with real-time updates, team collaboration features, and advanced filtering capabilities."
+    },
+    {
+      "name": "Analytics Dashboard",
+      "technologies": ["React", "D3.js", "Python", "Flask"],
+      "description": "Created an interactive analytics dashboard for visualizing business metrics with customizable charts, data export functionality, and automated reporting."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "stats": [
+    {
+      "iconType": "phone",
+      "label": "# Calls",
+      "value": "0",
+      "percentage": "0.00%",
+      "iconBgColor": "bg-purple-600"
+    },
+    {
+      "iconType": "phoneIncoming",
+      "label": "# Connected Calls",
+      "value": "0",
+      "percentage": "0.00%",
+      "iconBgColor": "bg-blue-600"
+    },
+    {
+      "iconType": "voicemail",
+      "label": "# Voicemails",
+      "value": "0",
+      "percentage": "",
+      "iconBgColor": "bg-cyan-600"
+    },
+    {
+      "iconType": "phoneMissed",
+      "label": "# No Answer",
+      "value": "0",
+      "percentage": "",
+      "iconBgColor": "bg-gray-600"
+    },
+    {
+      "iconType": "phoneOff",
+      "label": "# Call Failures",
+      "value": "0",
+      "percentage": "0.00%",
+      "iconBgColor": "bg-red-600"
+    },
+    {
+      "iconType": "clock",
+      "label": "Avg Call Duration",
+      "value": "0",
+      "percentage": "0.00%",
+      "iconBgColor": "bg-orange-600"
+    },
+    {
+      "iconType": "star",
+      "label": "# 5 Star Reviews",
+      "value": "0",
+      "percentage": "",
+      "iconBgColor": "bg-yellow-600"
+    },
+    {
+      "iconType": "megaphone",
+      "label": "# Total Campaigns",
+      "value": "0",
+      "percentage": "",
+      "iconBgColor": "bg-green-600"
+    }
+  ],
+  "campaignChartData": [
+    { "date": "29/01", "campaigns": 0 },
+    { "date": "30/01", "campaigns": 0 },
+    { "date": "31/01", "campaigns": 0 },
+    { "date": "01/02", "campaigns": 0 },
+    { "date": "02/02", "campaigns": 0 },
+    { "date": "03/02", "campaigns": 0 },
+    { "date": "04/02", "campaigns": 0 }
+  ],
+  "callsChartData": [
+    { "date": "29/01", "connected": 0, "callbacks": 0 },
+    { "date": "30/01", "connected": 0, "callbacks": 0 },
+    { "date": "31/01", "connected": 0, "callbacks": 0 },
+    { "date": "01/02", "connected": 0, "callbacks": 0 },
+    { "date": "02/02", "connected": 0, "callbacks": 0 },
+    { "date": "03/02", "connected": 0, "callbacks": 0 },
+    { "date": "04/02", "connected": 0, "callbacks": 0 }
+  ]
+}

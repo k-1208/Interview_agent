@@ -1,0 +1,319 @@
+{
+  "basicInfo": {
+    "name": "Sarah Mitchell",
+    "status": "Strong Hire",
+    "title": "Senior Software Engineer at TechCorp Inc.",
+    "email": "sarah.mitchell@email.com",
+    "phone": "+1 (415) 555-0182",
+    "location": "San Francisco, CA",
+    "experience": "7 years experience"
+  },
+  "appliedFor": {
+    "position": "Staff Software Engineer",
+    "department": "Platform Engineering",
+    "location": "San Francisco, CA (Hybrid)",
+    "salaryRange": "$180,000 - $220,000",
+    "appliedDate": "Jan 14"
+  },
+  "overallScore": {
+    "score": 87,
+    "grade": "A-",
+    "percentage": 0.87,
+    "stars": 4.5
+  },
+  "scoreOverview": [
+    {
+      "id": "resume",
+      "title": "Resume",
+      "subtitle": "Skills & Experience Match",
+      "score": 85,
+      "percentage": 0.85,
+      "grade": "A-"
+    },
+    {
+      "id": "prequalification",
+      "title": "Prequalification",
+      "subtitle": "Initial Screening Call",
+      "score": 89,
+      "percentage": 0.89,
+      "grade": "A-"
+    },
+    {
+      "id": "interview",
+      "title": "Interview",
+      "subtitle": "Technical Interview",
+      "score": 88,
+      "percentage": 0.88,
+      "grade": "A-"
+    }
+  ],
+  "aiInterviewAnalysis": {
+    "duration": "32 min interview",
+    "questionsAnswered": "18 questions answered",
+    "metrics": [
+      {
+        "icon": "MessageSquare",
+        "label": "Response Quality",
+        "value": "92%",
+        "status": "Excellent",
+        "color": "blue"
+      },
+      {
+        "icon": "Target",
+        "label": "Relevance",
+        "value": "88%",
+        "status": "Strong",
+        "color": "green"
+      },
+      {
+        "icon": "Clock",
+        "label": "Avg Response Time",
+        "value": "1.8s",
+        "status": "Quick",
+        "color": "orange"
+      },
+      {
+        "icon": "TrendingUp",
+        "label": "Confidence Level",
+        "value": "85%",
+        "status": "High",
+        "color": "purple"
+      }
+    ]
+  },
+  "performanceTrend": {
+    "percentage": 75,
+    "comparison": "+12% vs. avg candidate"
+  },
+  "screeningQuestions": [
+    {
+      "question": "Are you currently authorized to work in the United States?",
+      "answer": "Yes, I am a US citizen",
+      "verified": true
+    },
+    {
+      "question": "What is your expected salary range?",
+      "answer": "$145,000 - $175,000",
+      "verified": true,
+      "highlighted": true
+    },
+    {
+      "question": "What is your notice period at your current job?",
+      "answer": "2 weeks",
+      "verified": true
+    },
+    {
+      "question": "Are you willing to work in a hybrid setting (3 days/week in office)?",
+      "answer": "Yes, that works for me",
+      "verified": true
+    },
+    {
+      "question": "Do you have experience managing teams?",
+      "answer": "Yes, I currently lead a team of 8 engineers",
+      "verified": true
+    }
+  ],
+  "communicationStyle": {
+    "metrics": [
+      {
+        "label": "Clarity",
+        "status": "Excellent",
+        "percentage": 92
+      },
+      {
+        "label": "Conciseness",
+        "status": "Strong",
+        "percentage": 85
+      },
+      {
+        "label": "Technical Vocabulary",
+        "status": "Advanced",
+        "percentage": 88
+      }
+    ],
+    "summary": "Uses professional language with strong technical articulation. Responds thoughtfully with well-structured answers."
+  },
+  "keyFindings": [
+    {
+      "icon": "✓",
+      "text": "Salary expectations align with budget",
+      "color": "text-green-400"
+    },
+    {
+      "icon": "✓",
+      "text": "Available within hiring timeline",
+      "color": "text-green-400"
+    },
+    {
+      "icon": "✓",
+      "text": "Enthusiastic about the role and company",
+      "color": "text-green-400"
+    },
+    {
+      "icon": "✓",
+      "text": "Strong leadership experience confirmed",
+      "color": "text-green-400"
+    }
+  ],
+  "interviewHighlights": [
+    {
+      "title": "System Design Question",
+      "timestamp": "4:32 - 12:18",
+      "duration": "7m 46s",
+      "positive": true
+    },
+    {
+      "title": "Leadership Experience",
+      "timestamp": "18:45 - 23:12",
+      "duration": "4m 27s",
+      "positive": true
+    },
+    {
+      "title": "Technical Challenge",
+      "timestamp": "25:33 - 29:41",
+      "duration": "4m 8s",
+      "positive": true
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Tech Solutions Inc.",
+      "period": "January 2022 - Present",
+      "highlighted": true,
+      "verified": true,
+      "achievements": [
+        "Lead development of scalable web applications using React and Node.js",
+        "Mentored junior developers and conducted code reviews",
+        "Implemented CI/CD pipelines reducing deployment time by 40%",
+        "Collaborated with cross-functional teams to deliver high-quality software solutions"
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Digital Innovations Ltd.",
+      "period": "June 2019 - December 2021",
+      "highlighted": false,
+      "verified": true,
+      "achievements": [
+        "Developed and maintained RESTful APIs using Express.js and MongoDB",
+        "Built responsive user interfaces with React and TypeScript",
+        "Optimized database queries improving performance by 30%",
+        "Participated in agile development processes and sprint planning"
+      ]
+    },
+    {
+      "title": "Junior Developer",
+      "company": "StartUp Ventures",
+      "period": "March 2018 - May 2019",
+      "highlighted": false,
+      "verified": true,
+      "achievements": [
+        "Assisted in building web applications using JavaScript and Python",
+        "Wrote unit tests and performed debugging",
+        "Contributed to documentation and technical specifications",
+        "Learned modern development practices and version control with Git"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.S. Computer Science",
+      "institution": "Stanford University",
+      "year": "2017",
+      "verified": true
+    },
+    {
+      "degree": "B.S. Computer Engineering",
+      "institution": "UC Berkeley",
+      "year": "2015",
+      "verified": true
+    }
+  ],
+  "culturalFit": {
+    "workStyle": ["Collaborative", "Proactive"],
+    "valuesMatch": {
+      "percentage": 94,
+      "status": "Excellent Fit"
+    },
+    "learningAttitude": 5,
+    "teamPlayer": 4
+  },
+  "technicalSkills": [
+    { "skill": "Python", "level": 94, "color": "bg-orange-500" },
+    { "skill": "React", "level": 88, "color": "bg-orange-500" },
+    { "skill": "Go", "level": 85, "color": "bg-orange-500" },
+    { "skill": "AWS", "level": 88, "color": "bg-orange-500" },
+    { "skill": "Kubernetes", "level": 82, "color": "bg-orange-400" },
+    { "skill": "PostgreSQL", "level": 85, "color": "bg-orange-500" }
+  ],
+  "softSkills": [
+    { "skill": "Leadership", "level": 88 },
+    { "skill": "Communication", "level": 92 },
+    { "skill": "Problem Solving", "level": 90 },
+    { "skill": "Teamwork", "level": 85 }
+  ],
+  "availability": {
+    "noticePeriod": "2 weeks",
+    "earliestStart": "Feb 1, 2026",
+    "interviewAvailability": "Flexible",
+    "alignsWithTimeline": true
+  },
+  "salaryExpectations": {
+    "expectedRange": "$145,000 - $175,000",
+    "positionBudget": "$180,000 - $220,000",
+    "withinBudget": true,
+    "additionalPreferences": "Equity options, Health benefits, Remote flexibility"
+  },
+  "notableQuotes": [
+    {
+      "quote": "I believe in empowering team members to own their work while providing guidance when needed.",
+      "context": "On leadership style"
+    },
+    {
+      "quote": "At TechCorp, I redesigned our payment processing system to handle 10x the load.",
+      "context": "On technical achievement"
+    }
+  ],
+  "strengths": [
+    "Deep technical expertise in distributed systems",
+    "Proven track record of team leadership",
+    "Excellent communication skills"
+  ],
+  "growthAreas": [
+    "Could benefit from more exposure to ML/AI technologies",
+    "Limited experience with data engineering pipelines"
+  ],
+  "poolComparison": {
+    "ranking": "Top 8%",
+    "rank": 3,
+    "totalCandidates": 42,
+    "technicalPercentile": "95th percentile",
+    "experiencePercentile": "88th percentile"
+  },
+  "verification": {
+    "verifiedCount": 12,
+    "hasMinorFlag": true,
+    "flagDescription": "Team Size Exaggeration"
+  },
+  "pipeline": {
+    "steps": [
+      {
+        "name": "Email Interview Screen",
+        "completed": true,
+        "status": "blue"
+      },
+      {
+        "name": "Reference Checks",
+        "completed": true,
+        "status": "green"
+      },
+      {
+        "name": "Offer Reservation",
+        "completed": false,
+        "status": "pending"
+      }
+    ]
+  },
+  "summary": "Excellent candidate with strong technical skills and leadership experience. Articulate, confident, and demonstrates deep understanding of system design principles."
+}
